@@ -1,41 +1,41 @@
 # Contents
-[**Overview** 3](#_Toc45886175)
+[**Overview**](#_Toc45886175)
 
-[**Scrum Team** 4](#_Toc45886176)
+[**Scrum Team**](#_Toc45886176)
 
-[Scrum Master 4](#_Toc45886177)
+[Scrum Master](#_Toc45886177)
 
-[Development Team 4](#_Toc45886178)
+[Development Team](#_Toc45886178)
 
-[Product Owner 4](#_Toc45886179)
+[Product Owner](#_Toc45886179)
 
-[**Artifacts of Scrum** 4](#_Toc45886180)
+[**Artifacts of Scrum**](#_Toc45886180)
 
-[Product Backlog 4](#_Toc45886181)
+[Product Backlog](#_Toc45886181)
 
-[Sprint Backlog 5](#_Toc45886182)
+[Sprint Backlog](#_Toc45886182)
 
-[Increment 5](#_Toc45886183)
+[Increment](#_Toc45886183)
 
-[**Scrum Ceremonies** 5](#_Toc45886184)
+[**Scrum Ceremonies**](#_Toc45886184)
 
-[Sprint 5](#_Toc45886185)
+[Sprint](#_Toc45886185)
 
-[Standup/Scrum 5](#_Toc45886186)
+[Standup/Scrum](#_Toc45886186)
 
-[Sprint Planning 6](#_Toc45886187)
+[Sprint Planning](#_Toc45886187)
 
-[Sprint Review 8](#_Toc45886188)
+[Sprint Review](#_Toc45886188)
 
-[Sprint Retrospective 8](#_Toc45886189)
+[Sprint Retrospective](#_Toc45886189)
 
-[**Scrum Workflow for Projects** 9](#_Toc45886190)
+[**Scrum Workflow for Projects**](#_Toc45886190)
 
-[Starting a Story 9](#_Toc45886191)
+[Starting a Story](#_Toc45886191)
 
-[Working Through the Story 9](#_Toc45886192)
+[Working Through the Story](#_Toc45886192)
 
-[Wrapping up a Story 10](#_Toc45886193)
+[Wrapping up a Story](#_Toc45886193)
 
 # **Overview**
 
