@@ -1,15 +1,15 @@
 # Contents
-[**Overview**](#overview)
+1. [**Overview**](#overview)
 
-[**Scrum Team**](#scrum-team)
+2. [**Scrum Team**](#scrum-team)
 
-[Scrum Master](#scrum-master)
+a. [Scrum Master](#scrum-master)
 
-[Development Team](#development-team)
+b. [Development Team](#development-team)
 
-[Product Owner](#product-owner)
+c. [Product Owner](#product-owner)
 
-[**Artifacts of Scrum**](#artifacts-of-scrum)
+3. [**Artifacts of Scrum**](#artifacts-of-scrum)
 
 [Product Backlog](#product-backlog)
 
@@ -17,7 +17,7 @@
 
 [Increment](#increment)
 
-[**Scrum Ceremonies**](#scrum-ceremonies)
+4. [**Scrum Ceremonies**](#scrum-ceremonies)
 
 [Sprint](#sprint)
 
@@ -29,7 +29,7 @@
 
 [Sprint Retrospective](#sprint-retrospective)
 
-[**Scrum Workflow for Projects**](#scrum-workflow-for-projects)
+5. [**Scrum Workflow for Projects**](#scrum-workflow-for-projects)
 
 [Starting a Story](#starting-a-story)
 
