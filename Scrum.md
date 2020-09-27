@@ -3,39 +3,39 @@
 
 2. [**Scrum Team**](#scrum-team)
 
-a. [Scrum Master](#scrum-master)
+    1. [Scrum Master](#scrum-master)
 
-b. [Development Team](#development-team)
+    2. [Development Team](#development-team)
 
-c. [Product Owner](#product-owner)
+    3. [Product Owner](#product-owner)
 
 3. [**Artifacts of Scrum**](#artifacts-of-scrum)
 
-[Product Backlog](#product-backlog)
+    1. [Product Backlog](#product-backlog)
 
-[Sprint Backlog](#sprint-backlog)
+    2. [Sprint Backlog](#sprint-backlog)
 
-[Increment](#increment)
+    3. [Increment](#increment)
 
 4. [**Scrum Ceremonies**](#scrum-ceremonies)
 
-[Sprint](#sprint)
+    1. [Sprint](#sprint)
 
-[Standup/Scrum](#standup/scrum)
+    2. [Standup/Scrum](#standup/scrum)
 
-[Sprint Planning](#sprint-planning)
+    3. [Sprint Planning](#sprint-planning)
 
-[Sprint Review](#sprint-review)
+    4. [Sprint Review](#sprint-review)
 
-[Sprint Retrospective](#sprint-retrospective)
+    5. [Sprint Retrospective](#sprint-retrospective)
 
 5. [**Scrum Workflow for Projects**](#scrum-workflow-for-projects)
 
-[Starting a Story](#starting-a-story)
+    1. [Starting a Story](#starting-a-story)
 
-[Working Through the Story](#working-through-the-story)
+    2. [Working Through the Story](#working-through-the-story)
 
-[Wrapping up a Story](#wrapping-up-a-story)
+    3. [Wrapping up a Story](#wrapping-up-a-story)
 
 # **Overview**
 
