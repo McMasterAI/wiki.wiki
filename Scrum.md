@@ -176,8 +176,8 @@ At the completion of a story, you will need to do several things:
 
 1. **Test your code!** The last thing you want to happen is that you and your team do so much hard work and it all breaks because one of your functions doesn&#39;t work as expected or there was a bug in your code.
 
-1. **Ask for a peer review!** If you want to make your code the best it can, then you should ask for multiple opinions on your code. There should be a formal code review process for most companies, but we won&#39;t hold you to that at Mac AI. Just send a friendly message to your team member or project manager asking them to have a look at your changes/additions.
+2. **Ask for a peer review!** If you want to make your code the best it can, then you should ask for multiple opinions on your code. There should be a formal code review process for most companies, but we won&#39;t hold you to that at Mac AI. Just send a friendly message to your team member or project manager asking them to have a look at your changes/additions.
 
 ![](RackMultipart20200927-4-1gtvv1h_html_59791f27ea4ca34b.gif)
 
-1. When you think your code is good to go, then your need to **merge to the current release branch.** This can get a little complicated, so we have a more in-depth explanation for how to do this in the tech doc as mentioned above. Found [here](https://mcmasteru365.sharepoint.com/sites/McMasterAISociety392/_layouts/15/Doc.aspx?OR=teams&amp;action=edit&amp;sourcedoc=%7B7AE879F0-B4F0-469A-9111-4A4147FCC862%7D).
+3. When you think your code is good to go, then your need to **merge to the current release branch.** This can get a little complicated, so we have a more in-depth explanation for how to do this in the tech doc as mentioned above. Found [here](https://mcmasteru365.sharepoint.com/sites/McMasterAISociety392/_layouts/15/Doc.aspx?OR=teams&amp;action=edit&amp;sourcedoc=%7B7AE879F0-B4F0-469A-9111-4A4147FCC862%7D).
