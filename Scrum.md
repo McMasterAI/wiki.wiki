@@ -1,39 +1,39 @@
 # Contents
-[**Overview**](https://github.com/McMasterAI/wiki/wiki/Scrum#overview)
+[**Overview**](#overview)
 
-[**Scrum Team**](https://github.com/McMasterAI/wiki/wiki/Scrum#scrum-team)
+[**Scrum Team**](#scrum-team)
 
-[Scrum Master](https://github.com/McMasterAI/wiki/wiki/Scrum#scrum-master)
+[Scrum Master](#scrum-master)
 
-[Development Team](https://github.com/McMasterAI/wiki/wiki/Scrum#development-team)
+[Development Team](#development-team)
 
-[Product Owner](https://github.com/McMasterAI/wiki/wiki/Scrum#product-owner)
+[Product Owner](#product-owner)
 
-[**Artifacts of Scrum**](https://github.com/McMasterAI/wiki/wiki/Scrum#artifacts-of-scrum)
+[**Artifacts of Scrum**](#artifacts-of-scrum)
 
-[Product Backlog](https://github.com/McMasterAI/wiki/wiki/Scrum#product-backlog)
+[Product Backlog](#product-backlog)
 
-[Sprint Backlog](https://github.com/McMasterAI/wiki/wiki/Scrum#sprint-backlog)
+[Sprint Backlog](#sprint-backlog)
 
-[Increment](https://github.com/McMasterAI/wiki/wiki/Scrum#increment)
+[Increment](#increment)
 
-[**Scrum Ceremonies**](https://github.com/McMasterAI/wiki/wiki/Scrum#scrum-ceremonies)
+[**Scrum Ceremonies**](#scrum-ceremonies)
 
-[Sprint](https://github.com/McMasterAI/wiki/wiki/Scrum#sprint)
+[Sprint](#sprint)
 
-[Standup/Scrum](https://github.com/McMasterAI/wiki/wiki/Scrum#standup/scrum)
+[Standup/Scrum](#standup/scrum)
 
-[Sprint Planning](https://github.com/McMasterAI/wiki/wiki/Scrum#sprint-planning)
+[Sprint Planning](#sprint-planning)
 
-[Sprint Review](https://github.com/McMasterAI/wiki/wiki/Scrum#sprint-review)
+[Sprint Review](#sprint-review)
 
-[Sprint Retrospective](https://github.com/McMasterAI/wiki/wiki/Scrum#sprint-retrospective)
+[Sprint Retrospective](#sprint-retrospective)
 
-[**Scrum Workflow for Projects**](https://github.com/McMasterAI/wiki/wiki/Scrum#scrum-workflow-for-projects)
+[**Scrum Workflow for Projects**](#scrum-workflow-for-projects)
 
-[Starting a Story](https://github.com/McMasterAI/wiki/wiki/Scrum#starting-a-story)
+[Starting a Story](#starting-a-story)
 
-[Working Through the Story](https://github.com/McMasterAI/wiki/wiki/Scrum#working-through-the-story)
+[Working Through the Story](#working-through-the-story)
 
 [Wrapping up a Story](#wrapping-up-a-story)
 
