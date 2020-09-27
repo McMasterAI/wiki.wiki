@@ -1,7 +1,4 @@
 # Contents
-
-[Version History 2](#_Toc45886174)
-
 [**Overview** 3](#_Toc45886175)
 
 [**Scrum Team** 4](#_Toc45886176)
