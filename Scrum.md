@@ -1,7 +1,7 @@
 # Contents
-[**Overview**](#_Toc45886175)
+[**Overview**](https://github.com/McMasterAI/wiki/wiki/Scrum#overview)
 
-[**Scrum Team**](#_Toc45886176)
+[**Scrum Team**](https://github.com/McMasterAI/wiki/wiki/Scrum#scrum team)
 
 [Scrum Master](#_Toc45886177)
 
