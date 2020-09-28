@@ -47,7 +47,7 @@ What is scrum? – not a methodology, a set of flexible guidelines. A framework.
 
 Why use scrum? – focused on people, the better the people work together, the better the work will be. Can account for changes in the project team or project deliverables. It is a team-focused project development methodology.
 
-![](RackMultipart20200927-4-1gtvv1h_html_97aee59aa150e223.gif)
+![](https://1.bp.blogspot.com/-6NirACd8JG4/Ww8V4s03ViI/AAAAAAAASJo/KO43oDkdDdg3vufDzDXy0jVOZ_Mt2_bcgCLcBGAs/s1600/scrum-workflow.png)
 
 # **Scrum Team**
 
