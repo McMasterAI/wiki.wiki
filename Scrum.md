@@ -63,7 +63,7 @@ The core of the team. The team is self-organizing, meaning that the team themsel
 
 The owner of the product. Has information about the product and know what they want the result to look like.
 
-![](RackMultipart20200927-4-1gtvv1h_html_391a2fabecdcb7b4.gif)
+![](https://www.solutionsiq.com/wp-content/uploads/2016/06/Simple-Scrum-Team-Icons_Artboard-1-300x300.png)
 
 # **Artifacts of Scrum**
 
@@ -102,7 +102,7 @@ A daily standup, or daily scrum is a ceremony in which the team gets together to
 
 This allows team members to understand what is currently being worked on and if there are any problems encountered by a team member, then the solution may lie with another team member&#39;s aid. The attendees of a daily standup are the scrum master and the development team.
 
-![](RackMultipart20200927-4-1gtvv1h_html_983087738498dc59.gif)
+![](https://webhat.files.wordpress.com/2010/08/scrum.png)
 
 Key points:
 
@@ -122,7 +122,7 @@ The sprint planning is a ceremony which occurs in the middle of a sprint. The go
 
 The scrum master will work with the development team to break down the item(s) from the product backlog into stories for the sprint backlog with input from the product owner on which tasks are most important. The product backlog items should be broken into small stories that can be completed within a sprint. Points will then be assigned by the development team collectively. The recommended max points per story is 8, however there may be cases where it is more. If possible, break down the story into smaller stories so that the number of points does not exceed 8. If this is not possible, then more people can be assigned to the story so that it may be completed in a single sprint. If changes to the sprint backlog are required based on new insight, then the sprint backlog can be modified at any time during the sprint. If any changes are required for the product based on new/changed requirements from the product owner, then those changes will be made in the product backlog, which can then be pulled into the sprint backlog during a later sprint.
 
-![](RackMultipart20200927-4-1gtvv1h_html_d44d92dedf4baa14.gif)
+![](https://managinggamedev.files.wordpress.com/2017/01/92521-14jf2wzzl3rpvjhontpwcqa.png?w=825)
 
 When deciding what work will be completed during the next sprint, the scrum master will list out the stories that the development team has planned, and each member will choose their own stories based on their capacity for the sprint. For example, a two-week sprint should have development team members&#39; sprint capacity at 8 points. This can be composed of a single, or multiple stories.
 
@@ -148,7 +148,7 @@ Key points:
 
 Look at the past performance of the team in the last sprint.
 
-![](RackMultipart20200927-4-1gtvv1h_html_9cbd793470099334.gif)
+![](https://socketsandlightbulbs.files.wordpress.com/2014/11/scrumtrooper-sprint-retrospectives.jpg)
 
 The sprint retrospective is where any member of the team can voice their concerns with how the development team is managed, or how the project is going. Often, this may include a team building exercise to allow team members to more easily voice their opinion. There are three areas that are important to cover:
 
@@ -174,10 +174,10 @@ Working through the story, you just need to be aware of a few things. Keep your 
 
 At the completion of a story, you will need to do several things:
 
-1. **Test your code!** The last thing you want to happen is that you and your team do so much hard work and it all breaks because one of your functions doesn&#39;t work as expected or there was a bug in your code.
+1. **Test your code!** The last thing you want to happen is that you and your team do so much hard work and it all breaks because one of your functions doesn't work as expected or there was a bug in your code.
 
-2. **Ask for a peer review!** If you want to make your code the best it can, then you should ask for multiple opinions on your code. There should be a formal code review process for most companies, but we won&#39;t hold you to that at Mac AI. Just send a friendly message to your team member or project manager asking them to have a look at your changes/additions.
+2. **Ask for a peer review!** If you want to make your code the best it can, then you should ask for multiple opinions on your code. There should be a formal code review process for most companies, but we won't hold you to that at Mac AI. Just send a friendly message to your team member or project manager asking them to have a look at your changes/additions.
 
-![](RackMultipart20200927-4-1gtvv1h_html_59791f27ea4ca34b.gif)
+![](https://images.theconversation.com/files/50774/original/vtgbsqtx-1402449234.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=926&fit=clip)
 
 3. When you think your code is good to go, then your need to **merge to the current release branch.** This can get a little complicated, so we have a more in-depth explanation for how to do this in the tech doc as mentioned above. Found [here](https://mcmasteru365.sharepoint.com/sites/McMasterAISociety392/_layouts/15/Doc.aspx?OR=teams&amp;action=edit&amp;sourcedoc=%7B7AE879F0-B4F0-469A-9111-4A4147FCC862%7D).
