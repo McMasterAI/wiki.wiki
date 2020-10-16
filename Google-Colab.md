@@ -1,0 +1,3 @@
+Colab is a resource you can use for easily accessible development of Python code for all kinds of applications (no installation required!). It  comes preinstalled with google drive integration, preinstalled python libraries (Tensorflow, Numpy, etc ...), and GPUs for heavy lifting.
+
+Here's a tutorial for [How to Use Google Colab](https://colab.research.google.com/drive/10r8f4sQ3eyD_KDc88FVMxilmjX1KhtW5?usp=sharing).
