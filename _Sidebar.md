@@ -6,6 +6,8 @@
 
 - [Google Colab](https://github.com/McMasterAI/wiki/wiki/Google-Colab)
 
+- [ Reading List ]()
+
 **Processes**
 
 - [Scrum](https://github.com/McMasterAI/wiki/wiki/Scrum)
