@@ -6,7 +6,10 @@
 
 - [Google Colab](https://github.com/McMasterAI/wiki/wiki/Google-Colab)
 
-- [ Reading List ]()
+- [ Reading List ](https://github.com/McMasterAI/wiki/wiki/Reading-List)
+
+  - [ Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#technical-books)
+  - [ Non-Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#non-technical-books) 
 
 **Processes**
 
