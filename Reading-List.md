@@ -31,6 +31,10 @@ The book explains machine learning from first principles, defining what a vector
 
 The author has made the book available **for free online** in the [author's wiki](http://themlbook.com/wiki/doku.php?id=start)
 
+While code isn't explicitly, the author used python to generate the graphs and visuals in the book. There is also bonus content available, for the eager reader to review implementations of data visualization, and the algorithms discussed. 
+
+Relevant code is kept open-sourced in [theMLbook GitHub repository](https://github.com/aburkov/theMLbook)
+
 ### Its For You If:
 
 - You want a ground up approach, learning the fundamentals 
