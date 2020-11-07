@@ -137,4 +137,36 @@ The author has distributed the book free online under the "read-first, but later
 
 <hr>
 
+## Reinforcement Learning - An Introduction 2nd Ed.- Barto & Sutton
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/41bt5QGUcCL._SX387_BO1,204,203,200_.jpg" height="400" />
+
+### Summary
+
+Considered to be one of the most comprehensive texts for the field of machine learning called *reinforcement learning*. Reinforcement learning is the study of how an agent can best act in some environment to optimize for a reward. _Reinforcement Learning - An Introduction_ provides clear explanations of the key algorithms in the field, with the latest edition covering modern examples such as _AlphaGo Zero_, the Atari game playing AI from DeepMind. 
+
+
+### Its For You If:
+
+- You're interested in learning about Reinforcement Learning
+
+- You have a project or problem that can be modeled with an environment, and an agent 
+
+- You love video games & want to tinker with complicated AI in games
+
+- You want to learn about:
+
+  - Multi-armed Bandit Problems
+  - Finite Markov Decision Processes
+  - Dynamic Programming 
+  - Monte Carlo Methods
+  - Temporal-Difference Learning
+  - Policy Prediction Methods
+  - Policy Gradient Methods
+  - Psychology (with respect to machine learning)
+  - Neuroscience (with respect to machine learning)
+  - Case Studies and Application (IBM Watson on _Jeopardy_, AlphaGo with Go and Atari, etc.)
+
+<hr>
+
 # Non-Technical Books
