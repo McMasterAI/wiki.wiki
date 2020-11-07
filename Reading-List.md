@@ -199,7 +199,7 @@ The author maintains an [official GitHub repository](https://github.com/davidADS
   - Variational Autoencoders
   - Generative Adversarial Networks (GANs)
   - RNNs for Text Processing
-  - RNNs for Music Proceesing
+  - RNNs for Music Processing
   - Reinforcement Learning for Game Playing
   - Transformers and BERT
 
