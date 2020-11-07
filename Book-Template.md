@@ -22,3 +22,5 @@ Don't provide a link to a sales page
 ### Its For You If:
 
 Provide a short bulleted list of the highlights of the book, and what would set it apart to a reader
+
+<hr>
