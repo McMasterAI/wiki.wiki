@@ -10,6 +10,7 @@
 
   - [ Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#technical-books)
   - [ Non-Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#non-technical-books) 
+  - [ New Book Template ](https://github.com/McMasterAI/wiki/wiki/Book-Template)
 
 **Processes**
 
