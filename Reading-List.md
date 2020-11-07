@@ -55,6 +55,8 @@ Relevant code is kept open-sourced in [theMLbook GitHub repository](https://gith
   - Problems & Solutioins 
   - Supervised & Unsupervised Learning
 
+<hr>
+
 ### Hands-On Machine Learning with Scikit-Learn & TensorFlow - Aurélien Géron
 
 
@@ -89,9 +91,50 @@ All data & code samples from the book, as well as solutions to exercises are inc
   - Deep learning algorithms (Convolution Neural Networks, Recurrent Neural Networks, Autoencoders)
   - Basics of Reinforcement learning
 
-
+<hr>
 
 
 ## Intermediate
+
+## [Machine Learning Engineering - Andriy Burkov](http://www.mlebook.com/wiki/doku.php)
+
+<img src="http://www.mlebook.com/wiki/lib/exe/fetch.php?w=900&tok=febfcc&media=kindle_cover.png" height="400" />
+
+### Summary
+
+_Machine Learning Engineering_ is a book centred around the engineering practices that support machine learning projects and systems in production environments. The primary focus of Burkov in the text is to explain best practices, principles, and theories in an applicable way. Unlike his previous work, _The Hundred Page Machine Learning Book_, an understanding of data science basics is assumed. The book is a practical guide for engineers that need to solve real-world problems with machine learning algorithms.
+
+## Reviews
+
+> "You're looking at one of the few true Applied Machine Learning books out there ... one of the most potentially-usefuly yet horribly mis-understood areas of engineering. ... If you intend to use machine learning to solve business problems at scale, I'm delighted you got your hands on this book. - Cassie Kozyrkov _Chief Decision Scientist, Google_
+
+### Where To Find It
+
+The author has distributed the book free online under the "read-first, but later" principle on the [Machine Learning Engineering wiki](http://www.mlebook.com/wiki/doku.php)
+
+
+
+### Its For You If:
+
+- You're comfortable with machine learning algorithms 
+
+- You want a better understanding of how to run a machine learning project
+
+- You want to learn industry best practices 
+
+- You're more focused on solving a real world problem than researching a topic
+
+- You're interest in learning:
+
+  - When to use machine learning
+  - Machine learning project lifecyle and how to manage a project
+  - Data Collection and Preparation
+  - Feature Engineering 
+  - Model Training Optimization Techniques
+  - Model Evaluation
+  - Model Deployment 
+  - Maintaining and Monitoring a ML System In Production
+
+<hr>
 
 # Non-Technical Books
