@@ -169,7 +169,7 @@ Considered to be one of the most comprehensive texts for the field of machine le
 
 <hr>
 
-## Generative Deep Learning, Teaching Machines to Paint, Write, Compose and Play - David Foster
+## Generative Deep Learning - David Foster
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/416KapTtFjL._SX379_BO1,204,203,200_.jpg" height="400" />
 
@@ -202,6 +202,38 @@ The author maintains an [official GitHub repository](https://github.com/davidADS
   - RNNs for Music Proceesing
   - Reinforcement Learning for Game Playing
   - Transformers and BERT
+
+<hr>
+
+## Hands-On Unsupervised Learning Using Python - Ankur A. Patel
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/51YgkT43jcL._SX379_BO1,204,203,200_.jpg" height="400" />
+
+### Summary
+
+_Hands-On Unsupervised Learning Using Python_ is a strong introduction to machine learning with unlabeled datasets. Covering many topics such as dimensionality reduction, recommender systems, anomaly detection, clustering and segmentation, Patel provides end-to-end code --examples to demonstrate the algorithms to the reader. The text breaks down Supervised, Unsupervised, and Semi-supervised learning, and explains how to recognize when to use the correct class of algorithm in a project.
+
+### Where To Find It
+
+The author has made the code in the text available for free in [the book's GitHub repository](https://github.com/aapatel09/handson-unsupervised-learning)
+
+### Its For You If:
+
+- You're solving a machine learning problem and don't have a labelled data
+
+- You want to expand your knowledge of ML beyond Supervised learning with example project
+
+- You're interest in learning:
+  - Dimensionality Reduction
+  - Anomaly Detection
+  - Clustering
+  - Group Segmentation
+  - Autoencoders
+  - Semi-supervised Learning
+  - Recommender Systems
+  - Feature Detection and Belief Networks
+  - GANs (Generative Adversarial Networks)
+  - Time Series Clustering
 
 <hr>
 
