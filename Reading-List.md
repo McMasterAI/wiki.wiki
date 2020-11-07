@@ -4,7 +4,7 @@ When first getting started with **AI/ML**, it may be difficult to know where to 
 
 Thankfully, Mac AI's community consists of many self-taught practitioners who all faced the same question. Below you'll find some of our favourite titles, with a brief description of _what_ they cover, and _why_ it was useful!
 
-Is your favourite book missing from the list? Feel free to add it! The Wiki is a community effort
+Is your favourite book missing from the list? Feel free to add it! The Wiki is a community effort. Here's a [book template](https://github.com/McMasterAI/wiki/wiki/Book-Template).
 
 
 # Technical Books 
@@ -88,6 +88,8 @@ All data & code samples from the book, as well as solutions to exercises are inc
   - Classic machine learning algorithms (Regression, Gradient Descent, Support Vector Machines, Trees and Forests )
   - Deep learning algorithms (Convolution Neural Networks, Recurrent Neural Networks, Autoencoders)
   - Basics of Reinforcement learning
+
+
 
 
 ## Intermediate
