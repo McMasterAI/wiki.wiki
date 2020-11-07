@@ -1,4 +1,4 @@
-## Hands-On Machine Learning with Scikit-Learn & TensorFlow - Aurélien Géron
+## Title Name - Author Name
 
 
 <img label="Book Cover / Relevant Image with height set to 400 px" src="" height="400" />
