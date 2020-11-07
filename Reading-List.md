@@ -169,4 +169,40 @@ Considered to be one of the most comprehensive texts for the field of machine le
 
 <hr>
 
+## Generative Deep Learning, Teaching Machines to Paint, Write, Compose and Play - David Foster
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/416KapTtFjL._SX379_BO1,204,203,200_.jpg" height="400" />
+
+### Summary
+
+Most machine learning projects are examples of classification models, or regression models. However, there is a class of machine learning algorithms that are able to not only consume data, but generate new examples of data. These are called _generative models_, and are explored in depth in this text. Foster's approach is very accessible and hands-on, with examples that will be similar to what the average reader will want to accomplish. The book is an up to date reference for generative modelling, covering generative-adversarial networks, encoder-decoder methods, and transformer text models.
+
+### Reviews
+
+> _Generative Deep Learning_ is an accessible introduction to the deep learning toolkit for generative modeling. If you are a creative practitioner who loves to tinker with code and want to apply deep learning to your work, then this book if for you. - David Ha, _Research Scientist, Google Brain_
+
+### Where To Find It
+
+The author maintains an [official GitHub repository](https://github.com/davidADSP/GDL_code)
+
+- A [branch](https://github.com/davidADSP/GDL_code/tree/tensorflow_2) is available that uses Tensorflow 2.x
+
+### Its For You If:
+
+- You want to create a model that also creates (creates new images, text, music, etc.)
+
+- You've done some machine learning before, or are familiar with some of the terms and concepts
+
+- You want to learn:
+
+  - Generative Modeling
+  - Variational Autoencoders
+  - Generative Adversarial Networks (GANs)
+  - RNNs for Text Processing
+  - RNNs for Music Proceesing
+  - Reinforcement Learning for Game Playing
+  - Transformers and BERT
+
+<hr>
+
 # Non-Technical Books
