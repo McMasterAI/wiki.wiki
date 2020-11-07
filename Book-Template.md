@@ -2,11 +2,7 @@
 
 ## Title Name - Author Name
 
-
-<img label="Book Cover / Relevant Image with height set to 400 px" src="" height="400" />
-
 \<img src="Link To Your Book Cover (or other image) Here" height="400" />
-
 
 ### Summary
 
@@ -35,7 +31,7 @@ Copy and Paste the below into the "edit" window of the [Reading List](https://gi
 ```
 ## Title Name - Author Name
 
-<img label="Book Cover / Relevant Image with height set to 400 px" src="" height="400" />
+<img src="link-to-your-image-here.com" height="400" />
 
 ### Summary
 
