@@ -9,6 +9,8 @@
 - [ Reading List ](https://github.com/McMasterAI/wiki/wiki/Reading-List)
 
   - [ Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#technical-books)
+    - [ Entry Level ](https://github.com/McMasterAI/wiki/wiki/Reading-List#entry-level) 
+    - [ Intermediate ](https://github.com/McMasterAI/wiki/wiki/Reading-List#intermediate)
   - [ Non-Technical Books ](https://github.com/McMasterAI/wiki/wiki/Reading-List#non-technical-books) 
   - [ New Book Template ](https://github.com/McMasterAI/wiki/wiki/Book-Template)
 
