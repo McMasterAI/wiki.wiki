@@ -55,6 +55,41 @@ Relevant code is kept open-sourced in [theMLbook GitHub repository](https://gith
   - Problems & Solutioins 
   - Supervised & Unsupervised Learning
 
+### Hands-On Machine Learning with Scikit-Learn & TensorFlow - Aurélien Géron
+
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/51+kYprYK1L._SX379_BO1,204,203,200_.jpg" height="400" />
+
+### Summary
+
+_Hands-On Machine Learning with Scikit-Learn & TensorFlow_ is great introduction for those wanting to get their hands dirty right away. If you're looking for a step-by-step guide through interesting machine learning projects, this book is the perfect choice. Covering a wide array of topics, starting from linear regressions and working all the way up to deep neural networks. The book explains how to get all the tooling required to get started implementing AI models setup in a beginner friendly way
+
+### Where To Find It
+
+All data & code samples from the book, as well as solutions to exercises are included in Aurélien Géron's GitHub repositories:
+- [TensorFlow 1.x Implementations](https://github.com/ageron/handson-ml)
+- [TensorFlow 2.x Implementations](https://github.com/ageron/handson-ml-2)
+
+### Its For You If:
+
+- You learn by doing 
+
+- You want to develop practical data science skills
+
+- You want to gain confidence in completing an end to end ML project
+
+- You want practice exercises with solutions available
+
+- You're interested in learning:
+
+  - Coding practices
+  - TensorFlow or Scikit-Learn
+  - How to write and train a model
+  - Classic machine learning algorithms (Regression, Gradient Descent, Support Vector Machines, Trees and Forests )
+  - Deep learning algorithms (Convolution Neural Networks, Recurrent Neural Networks, Autoencoders)
+  - Basics of Reinforcement learning
+
+
 ## Intermediate
 
 # Non-Technical Books
