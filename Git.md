@@ -4,6 +4,8 @@ WIP...
 
 1. [**Overview**](#overview)
 
+    1. [Git Terminology](#git-terminology)
+
 2. [**Basic Commands**](#basic-commands)
 
     1. [Clone](#git-clone)
@@ -50,6 +52,11 @@ But why do we want to use it? There are a few reasons.
 
 Those are a few reasons, but there are many more.
 
+## Git terminology
+
+1. Master branch: The branch that stores the current version of the code.
+2. GUI: Graphical User Interface. (A website is almost always a GUI)
+
 # **Basic Commands**
 
 ## git clone
@@ -64,9 +71,17 @@ The git repo URL can easily be found on GitHub on the project's homepage.
 
 This may be a the second option that you need to perform before you start working on the code. That will depend on the project structure. This command allows you to change the code on your local machine to another *branch*. A branch is another version of the source code which is stored in the same repository. Branches are mainly used for development to avoid affecting the main version of the source code when you are working on the codebase.
 
-```git branch <branch-name>```
+```git checkout <branch-name>```
 
 The list of branch names can be found on the homepage of the GitHub repo.
+
+## git branch
+
+If there is no existing branch for you to checkout or if you want to create a new branch for a story, you have to use the branch command:
+
+```git branch <branch-name>```
+
+This will create a branch from the currently checked-out branch with the branch name specified. After this, you will need to checkout the new branch to begin working on it.
 
 You may also want to delete a branch once you are done with it. After it is merged, you can run the command:
 
@@ -90,4 +105,35 @@ The ```<filename>``` parameter will need to be the filename from the perspective
 
 ## git commit
 
-Committing your code is the second step in the process of getting new code onto the git server.
+Committing your code is the second step in the process of getting new code onto the git server. When you make a commit, you are committing to your local machine and those changes are not made to the server yet.
+
+```git commit -m "commit message"```
+
+It is required for a commit message to be added in the commit. This can either be included directly in the command line, or will be required after the commit is made in the default editor. Either way, the commit message will be required. A commit message is a short message describing the changes that were made to the code.
+
+## git push
+
+Pushing is the final step in adding changes to the server (But not the final step in the process!). Once all relevant commits are made, use this command to push your changes to the git server. You will probably need to enter your GitHub credentials so the commits can be authorized.
+
+```git push```
+
+## git merge
+
+A merge is taking a branch and merging it's development history of the two branches. In other words, this will take the latest changes of both branches and include them into the destination branch. The easiest way to merge your development branch to the master branch is to do it through the GitHub GUI. For some projects it may be required to do it through the GUI as it contains options for reviews and finishing stories within ZenHub. But in case you do not need to merge through these methods, you can merge the currently checked out branch to any other branch by calling:
+
+```git merge <branch-name to merge to>```
+
+There are a number of complications that can happen when you are attempting to merge two branches. This will not cover all problems, but a possible solution is below.
+
+```
+git checkout master
+git pull
+git checkout <dev-branch>
+git merge master
+git checkout master
+git merge <dev-branch>
+```
+
+By following those steps, you may be able to prevent problems if the master branch had changed after the development branch was created from master. This will synchronize changes and push your latest changes to the master branch. The same steps can be performed through the GitHub GUI.
+
+# Useful Commands
