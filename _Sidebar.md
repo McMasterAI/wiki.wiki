@@ -35,11 +35,7 @@
 - [Git](https://github.com/McMasterAI/wiki/wiki/Git)
 
   - [ Basic Commands ](https://github.com/McMasterAI/wiki/wiki/Git#basic-commands)
-
   - [ Useful Commands ](https://github.com/McMasterAI/wiki/wiki/Git#useful-commands)
-
   - [ .gitignore ](https://github.com/McMasterAI/wiki/wiki/Git#gitignore)
-
   - [ README.md ](https://github.com/McMasterAI/wiki/wiki/Git#readmemd)
-
   - [ LICENSE ](https://github.com/McMasterAI/wiki/wiki/Git#license)
