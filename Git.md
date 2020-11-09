@@ -34,6 +34,8 @@ WIP...
 
     4. [Revert](#git-revert)
 
+    5. [Reset](#git-reset)
+
 3. [**.gitignore**](#gitignore)
 
 4. [**README.MD**](#readme)
@@ -137,3 +139,85 @@ git merge <dev-branch>
 By following those steps, you may be able to prevent problems if the master branch had changed after the development branch was created from master. This will synchronize changes and push your latest changes to the master branch. The same steps can be performed through the GitHub GUI.
 
 # Useful Commands
+
+## git status
+
+This command is useful in case you've forgotten what has been added (or removed) from the current commit. Calling ```git status``` will show you what is currently staged for the commit, if anything has been removed, or if there are any merge conflicts that need to be resolved.
+
+```git status```
+
+## git stash
+
+The stash command allows you to save any work or changes that have been made to the currently checked out branch. This will allow you to save your work in case you need to checkout a different branch since git will not allow you to switch branches if your local branch has any un-committed changes.
+
+```git stash```
+
+To re-apply the latest stash, simply run:
+
+```git stash apply```
+
+If you want to apply a different stash other than the latest, run:
+
+```git stash list```
+
+And lastly, to apply the stash:
+
+```git stash apply <stash number>```
+
+## git log
+
+The log command will display all commits made to the current branch with the commit message, time and commit hash code. This is useful when you want to revert your codebase to a certain commit, or if you want to check a commit hash, or if you need to check whether there will be merge conflicts.
+
+```git log```
+
+## git revert
+
+The revert command is useful in case you make a commit that you would like to undo. You can also go back any number of commit if you specify the correct commit hash. Use the git log command to find the commit hash, copy it and run the following:
+
+```git revert <commit hash>```
+
+It is important to know that even though reverting will take the code base back in time, the commits that you 'undid' will still show in the commit history. The revert command merely takes the code from the commit hash that you specified and re-commits it. This undoes the changes in the commits between, but does not erase the history. You will also need to perform ```git push``` to synchronize your changes with the git server.
+
+## git reset
+
+The reset command is like a last resort for git. If you have made many changes to your local repository and you would like to undo those changes, you can run the reset command to bring your commit history back to the same commit on the git server.
+
+```git reset```
+
+There are three types of resets.
+
+1. --soft
+    This will reset the commit HEAD (i.e. the current commit) to the same as the git server. All of the changes that are made before the reset are kept and seen as staged changes.
+2. --mixed
+    This will reset the commit HEAD to the same as the server and will keep the changes that were made before the reset, but those changes will appear as unstaged changes.
+3. --hard
+    This will do the same reset to the HEAD as the other two options, but will discard any changes made to the code.
+
+# .gitignore
+
+The gitignore is a very useful file when dealing with projects that, when compiled, can leave lots of 'junk'. This is the same with some IDEs and various other libraries and such. The gitignore can specify any file that matches a certain criteria to not be added to any commit unless specifically asked to. This is very useful when paired with ```git add *``` as sometimes this command can add unwanted changes or new files to the current commit. There are a few rules when writing a .gitignore file.
+
+1. You may specify a complete filename and path.
+    This is done by directly including the filename in the .gitignore file. E.g.
+
+    ```filename.txt``` **or** (to represent a specific file)
+
+    ```*.txt``` **or** (to represent any file with the extension .txt)
+
+    ```filename.*``` **or** (to represent any file who's name is filename, but has any extension)
+
+    ```foldername/filename.txt``` (to represent a file within a folder)
+
+2. You may specify folders
+    This is done by including the name of the folder along with any slashes ```/``` that are required. E.g.
+
+    ```foldername/``` **or**
+
+    ```foldername1/foldername2/``` (to represent folders within folders (and so on...))
+
+3. You may recursively specify files and folders.
+    In case you need a certain filename (or extension) to not be committed within a series of folders you may want to recursively define a .gitignore entry. E.g.
+
+    ```foldername/**``` **or** (to represent every file and folder under a directory recursively)
+
+    ```foldername/**/*.txt``` (to represent every file with extension .txt under the main folder and any subfolder)
