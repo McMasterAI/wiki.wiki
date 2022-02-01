@@ -1,6 +1,6 @@
 # Overview
 
-When first getting started with **AI/ML**, it may be difficult to know where to start. There's so many resources out there, so many courses, and so many books. It can be overwhelming, and difficult to find what might suit your learning needs. 
+When first exploring **AI/ML**, it may be difficult to know where to start. There's so many resources out there. Courses, articles, videos, and so many books. It can be overwhelming, and difficult to find what might suit your learning needs. 
 
 Thankfully, Mac AI's community consists of many self-taught practitioners who all faced the same question. Below you'll find some of our favourite titles, with a brief description of _what_ they cover, and _why_ it was useful!
 
